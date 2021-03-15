@@ -6,7 +6,7 @@
 * Raphael Pinheiro
 
 ### Introdução
-HomeHealth é uma plataforma que tem como objetivo conectar as pessoas que precisam de algum serviço de saude com o profissional que precisa prestar o serviço, contribuindo para o bem estar da humanidade proporcionando uma forma de socorrer ao proximo, melhorando a comunicação e avaliação de profissionais da área de saúde.
+HomeHealth é uma plataforma que tem como objetivo conectar as pessoas que precisam de algum serviço de saude com o profissional que precisa prestar o serviço (Nutricionistas ou Fisioterapeutas), contribuindo para o bem estar da humanidade proporcionando uma forma de socorrer ao proximo, melhorando a comunicação e avaliação de profissionais da área de saúde.
 
 ### Diagrama de atividades
 **Função principal:** Agendar consulta
