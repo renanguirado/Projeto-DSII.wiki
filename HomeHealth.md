@@ -10,6 +10,5 @@ HomeHealth é uma plataforma que tem como objetivo conectar as pessoas que preci
 
 ### Diagrama de atividades
 **Função principal:** Agendar consulta
-![(https://uploaddeimagens.com.br/imagens/5bSgn9g)]
 
 
