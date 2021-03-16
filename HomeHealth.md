@@ -10,6 +10,6 @@ HomeHealth é uma plataforma que tem como objetivo conectar as pessoas que preci
 
 ### Diagrama de atividades
 **Função principal:** Realizar a consulta
-https://ibb.co/dcQQd86
+* https://ibb.co/dcQQd86
 
 
