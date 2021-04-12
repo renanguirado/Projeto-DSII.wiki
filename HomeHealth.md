@@ -16,9 +16,7 @@ HomeHealth é uma plataforma que tem como objetivo conectar as pessoas que preci
 * https://ibb.co/jGwx6t2
 
 ### Diagrama de Modelo de domínio
-* https://ibb.co/tcdqk4t
-
-### Diagrama de Classes de domínio
 * https://ibb.co/hf9hN41
+
 
 
